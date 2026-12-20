@@ -25,3 +25,7 @@ Written 2026-12-02.
   consumer needs one.
 - **D4, hybrid transport and BLE.** Out of the ladder; each needs a radio or a tunnel server.
 - **D5, which CTAP versions.** The `fido` collection reads 2.1 and 2.2; the Alliance's pages do not offer 2.0 today.
+- **D6, U2F (CTAP1).** The `fido` collection lists U2F among its documents. Whether the older U2F framing and its
+  register and authenticate commands belong in this project's ladder, and at which rung, is open. Recorded 2026-12-20 when
+  the owner chose to keep Yubico-specific interfaces in their own project (`ykit`) and leave FIDO standards here. Nothing
+  has been read yet.
